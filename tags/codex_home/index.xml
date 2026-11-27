@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>CODEX_HOME on 404_@林达</title><link>https://linsk27.github.io/tags/codex_home/</link><description>Recent content in CODEX_HOME on 404_@林达</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>404_@林达</copyright><lastBuildDate>Fri, 27 Nov 2026 15:28:00 +0800</lastBuildDate><atom:link href="https://linsk27.github.io/tags/codex_home/index.xml" rel="self" type="application/rss+xml"/><item><title>C 盘又红了？别急着搬 Codex，先让 Agent 替你看一眼</title><link>https://linsk27.github.io/p/1127-codex-home-migration/</link><pubDate>Fri, 27 Nov 2026 14:41:31 +0800</pubDate><guid>https://linsk27.github.io/p/1127-codex-home-migration/</guid><description>&lt;p&gt;C 盘又红了。&lt;/p&gt;
+&lt;p&gt;我打开资源管理器找了半天，最后发现 Codex 的数据目录已经悄悄占了一大块：聊天历史、插件缓存、Skills、Computer Use，还有各种运行状态，全都堆在 &lt;code&gt;%USERPROFILE%\.codex&lt;/code&gt; 里。&lt;/p&gt;
+&lt;p&gt;第一反应当然是把目录挪到 D 盘。&lt;/p&gt;
+&lt;p&gt;我甚至一度想做成一个双击就跑的脚本：检查一下，复制一下，改个环境变量，结束。&lt;/p&gt;
+&lt;p&gt;后来发现，&lt;strong&gt;这个需求最不该做成的，恰好就是“无脑一键”。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Codex Home 看起来只是一个文件夹，实际还牵着 Windows 权限、沙盒、插件链接、历史会话路径和回滚记录。目录复制过去了，不代表应用真的在用新目录；配置看起来正常，也不代表出了问题还能退回来。&lt;/p&gt;
+&lt;p&gt;于是我换了一个思路：不是做一把自动搬家的大锤，而是做一个能检查、能解释、能停下来等人的 Agent Skill。&lt;/p&gt;
+&lt;p&gt;它叫 &lt;code&gt;codex-home-migrate&lt;/code&gt;。&lt;/p&gt;
+&lt;div class="skill-cta"&gt;
+&lt;div&gt;
+&lt;span class="skill-cta-kicker"&gt;AGENT SKILL&lt;/span&gt;
+&lt;strong&gt;不想自己逐项检查？直接让 Agent 先跑一遍。&lt;/strong&gt;
+&lt;p&gt;默认只读检测，确认方案后才执行迁移；保留源目录、回滚清单和验收报告。&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="skill-cta-actions"&gt;
+&lt;a href="https://linsk27.github.io/skills/"&gt;查看 Skill&lt;/a&gt;
+&lt;a class="primary" href="https://linsk27.github.io/downloads/skills/codex-home-migrate.zip" download&gt;下载&lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;h2 id="它不是一键搬家"&gt;它不是“一键搬家”
+&lt;/h2&gt;&lt;p&gt;这个 Skill 的默认行为很克制：&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;span class="lnt"&gt;2
+&lt;/span&gt;&lt;span class="lnt"&gt;3
+&lt;/span&gt;&lt;span class="lnt"&gt;4
+&lt;/span&gt;&lt;span class="lnt"&gt;5
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-text" data-lang="text"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;先只读检查，不修改任何文件
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;发现问题，先告诉你为什么不能搬
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;给出迁移方案，等你确认
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;真正执行前，再要求备份和完全退出 Codex
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;迁移后再做验收，失败就明确报错
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;我更愿意把它理解成一个随身携带的搬家顾问。&lt;/p&gt;
+&lt;p&gt;它会先看你的源目录、目标盘、剩余空间、文件系统、Codex 进程、沙盒组、服务状态和现有配置。只有全部检查通过，才会进入下一步。&lt;/p&gt;
+&lt;p&gt;如果 C 盘其实只是缓存太大，或者目标盘不是 NTFS，又或者 Codex 还挂在后台没退干净，它应该直接告诉你：“现在别搬。”&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;能拦住一次错误的迁移，本身就是价值。&lt;/strong&gt;&lt;/p&gt;
+&lt;h2 id="它解决的不是复制慢"&gt;它解决的不是“复制慢”
+&lt;/h2&gt;&lt;p&gt;真正麻烦的地方，通常藏在看不见的状态里：&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;你以为&lt;/th&gt;
+&lt;th&gt;实际还需要处理&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;文件复制完就行&lt;/td&gt;
+&lt;td&gt;文件数量、大小和链接都要核对&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;目录有权限就行&lt;/td&gt;
+&lt;td&gt;沙盒账户、继承权限和宽权限 ACE 都要检查&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;环境变量改完就行&lt;/td&gt;
+&lt;td&gt;应用真正生效的 &lt;code&gt;CODEX_HOME&lt;/code&gt; 必须指向新目录&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;有回滚文件就行&lt;/td&gt;
+&lt;td&gt;回滚清单必须能被正确解析&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;应用能打开就行&lt;/td&gt;
+&lt;td&gt;历史会话、模型、插件、Skills 和完整访问都要实测&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;这也是我在迁移过程中最惊讶的一点：真正危险的并不是“搬家失败”，而是&lt;strong&gt;工具告诉你成功了，应用却还在读旧目录。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;所以这个 Skill 的重点不是把文件复制得有多快，而是每次写操作前都能说清楚：&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;span class="lnt"&gt;2
+&lt;/span&gt;&lt;span class="lnt"&gt;3
+&lt;/span&gt;&lt;span class="lnt"&gt;4
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-text" data-lang="text"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;我要改什么？
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;为什么可以改？
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;改完怎么验证？
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;出错怎么退回去？
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;h2 id="怎么使用"&gt;怎么使用
+&lt;/h2&gt;&lt;p&gt;拿到 &lt;code&gt;codex-home-migrate.zip&lt;/code&gt; 后，先解压，再把 &lt;code&gt;codex-home-migrate&lt;/code&gt; 文件夹放到 Codex 的 Skills 目录：&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-text" data-lang="text"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;%CODEX_HOME%\skills\codex-home-migrate\
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;如果还没有自定义 &lt;code&gt;CODEX_HOME&lt;/code&gt;，默认位置通常是：&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-text" data-lang="text"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;%USERPROFILE%\.codex\skills\codex-home-migrate\
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;放好以后重启 Codex，让它重新加载 Skills。&lt;/p&gt;
+&lt;p&gt;第一次使用时，建议直接复制下面这段话给 Agent：&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt; 1
+&lt;/span&gt;&lt;span class="lnt"&gt; 2
+&lt;/span&gt;&lt;span class="lnt"&gt; 3
+&lt;/span&gt;&lt;span class="lnt"&gt; 4
+&lt;/span&gt;&lt;span class="lnt"&gt; 5
+&lt;/span&gt;&lt;span class="lnt"&gt; 6
+&lt;/span&gt;&lt;span class="lnt"&gt; 7
+&lt;/span&gt;&lt;span class="lnt"&gt; 8
+&lt;/span&gt;&lt;span class="lnt"&gt; 9
+&lt;/span&gt;&lt;span class="lnt"&gt;10
+&lt;/span&gt;&lt;span class="lnt"&gt;11
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-text" data-lang="text"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;用 $codex-home-migrate 帮我检查一次 Codex Home 迁移。
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;我想把 Codex 数据从 C 盘迁到 D:\CodexHome。
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;现在只做只读预检，不要修改任何文件、环境变量或注册表。
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;检查完成后请告诉我：
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;1. 这台电脑适不适合迁移
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;2. 有哪些阻断项
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;3. 推荐的目标目录和备份位置
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;4. 迁移过程中会改动什么
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;5. 如果失败怎么回滚
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;这一步不需要管理员权限，也不会动你的线上配置。&lt;/p&gt;
+&lt;p&gt;拿到报告以后，再决定要不要继续。&lt;/p&gt;
+&lt;p&gt;如果预检通过，并且你已经看懂了方案，可以继续发：&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;span class="lnt"&gt;2
+&lt;/span&gt;&lt;span class="lnt"&gt;3
+&lt;/span&gt;&lt;span class="lnt"&gt;4
+&lt;/span&gt;&lt;span class="lnt"&gt;5
+&lt;/span&gt;&lt;span class="lnt"&gt;6
+&lt;/span&gt;&lt;span class="lnt"&gt;7
+&lt;/span&gt;&lt;span class="lnt"&gt;8
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-text" data-lang="text"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;预检结果我看过了，确认按这个方案执行。
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Source: C:\Users\&amp;lt;你的用户名&amp;gt;\.codex
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Target: D:\CodexHome
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;备份和工作记录放在 D:\CodexHome-migration。
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;我会先完全退出 Codex。执行时不要启用全权模式，
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;也不要修改无关配置；任何一步失败都停下来等我。
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;真正需要管理员权限的步骤，Agent 应该要求你在管理员终端里执行，再把报告读回来。它不应该为了省事绕过权限，也不应该顺手关闭审批和沙盒。&lt;/p&gt;
+&lt;h2 id="迁移完之后"&gt;迁移完之后
+&lt;/h2&gt;&lt;p&gt;我不会把“日志里出现完成”当成结束。&lt;/p&gt;
+&lt;p&gt;迁移后的验收会继续检查：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;当前生效的 &lt;code&gt;CODEX_HOME&lt;/code&gt; 是否真的指向新目录；&lt;/li&gt;
+&lt;li&gt;回滚清单是否存在、格式是否正确；&lt;/li&gt;
+&lt;li&gt;配置和脚本里还有没有旧路径；&lt;/li&gt;
+&lt;li&gt;权限有没有被目标盘重新放开；&lt;/li&gt;
+&lt;li&gt;历史会话、模型、插件、Skills 和完整访问能否正常使用。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;只有这些都过了，才算真的搬完。&lt;/p&gt;
+&lt;p&gt;如果中途发现不对，回滚也有明确入口。源目录会一直保留，目标目录也不会被自动删除，避免“为了清理现场，把最后的证据也删了”。&lt;/p&gt;
+&lt;h2 id="为什么不用一个普通脚本"&gt;为什么不用一个普通脚本
+&lt;/h2&gt;&lt;p&gt;普通脚本擅长执行固定动作。&lt;/p&gt;
+&lt;p&gt;但给另一台电脑迁移 Codex，需要先理解那台电脑。&lt;/p&gt;
+&lt;p&gt;它的盘符、用户名、Codex 版本、沙盒状态、权限、目标文件系统，甚至目录里有没有自定义插件，都可能不一样。一个在作者机器上跑通的脚本，换台电脑未必还能成立。&lt;/p&gt;
+&lt;p&gt;所以这个 Skill 更像一套会思考的操作规范：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;先探测，不靠猜；&lt;/li&gt;
+&lt;li&gt;能自动判断的检查交给脚本；&lt;/li&gt;
+&lt;li&gt;需要承担风险的步骤交给用户确认；&lt;/li&gt;
+&lt;li&gt;遇到未知状态就停下来；&lt;/li&gt;
+&lt;li&gt;每次修改都留下报告和回滚路径。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;它适合 Windows 上使用 Codex、确实需要把数据目录迁到其他盘，并且愿意保留源目录一段时间的人。&lt;/p&gt;
+&lt;p&gt;如果只是想清缓存，或者你的电脑不允许管理员操作、目标盘不是 NTFS，直接迁移 Codex Home 并不是最好的选择。&lt;/p&gt;
+&lt;h2 id="最后"&gt;最后
+&lt;/h2&gt;&lt;p&gt;C 盘满了，把大目录搬走是很直觉的解决方案。&lt;/p&gt;
+&lt;p&gt;但 Codex Home 不是一个普通文件夹，它更像一个正在工作的桌面：聊天记录、权限、插件、沙盒和运行状态都摆在上面。&lt;/p&gt;
+&lt;p&gt;搬桌子当然可以，先看看哪些抽屉还连着线更重要。&lt;/p&gt;
+&lt;p&gt;如果你正准备给 Codex 搬家，建议先让 Agent 用 &lt;code&gt;codex-home-migrate&lt;/code&gt; 跑一遍只读检查。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;先确认值不值得搬，再决定怎么搬。&lt;/strong&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;本文基于 Windows 上的 Codex Desktop &lt;code&gt;26.1120.6357.0&lt;/code&gt; 整理。不同版本可能调整目录、注册表和数据库结构，执行前请重新检测。&lt;/p&gt;
+&lt;/blockquote&gt;</description></item></channel></rss>

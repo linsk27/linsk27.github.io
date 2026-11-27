@@ -7,6 +7,7 @@ GitHub profile: https://github.com/linsk27
 Project hub: https://linsk27.github.io/projects/
 GitHub projects index: https://linsk27.github.io/github/
 About page: https://linsk27.github.io/about/
+Skills hub: https://linsk27.github.io/skills/
 
 ## Maintained projects
 
@@ -22,6 +23,10 @@ About page: https://linsk27.github.io/about/
 - feidu: Nuxt 3, Vue, Tailwind CSS and ECharts smart-community dashboard. Project page: https://linsk27.github.io/projects/feidu/ Repository: https://github.com/linsk27/feidu Demo: https://feidu-murex.vercel.app
 - echarts-learn: Vue, Nuxt and ECharts dashboard practice. Project page: https://linsk27.github.io/projects/echarts-learn/ Repository: https://github.com/linsk27/echarts-learn
 - bilibili-nuxt3: Nuxt 3, Vue, TypeScript and Vant mobile project practice. Project page: https://linsk27.github.io/projects/bilibili-nuxt3/ Repository: https://github.com/linsk27/bilibili-nuxt3
+
+## Agent Skills
+
+- codex-home-migrate: Windows Codex Home migration skill with read-only preflight, guarded execution, acceptance checks, rollback records, and explicit permission boundaries. Skill page: https://linsk27.github.io/skills/#codex-home-migrate Download: https://linsk27.github.io/downloads/skills/codex-home-migrate.zip Article: https://linsk27.github.io/p/1127-codex-home-migration/
 
 ## Topics
 
