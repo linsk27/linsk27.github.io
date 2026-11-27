@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>404_@林达</title><link>https://linsk27.github.io/</link><description>Recent content on 404_@林达</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>404_@林达</copyright><lastBuildDate>Fri, 27 Nov 2026 16:29:09 +0800</lastBuildDate><atom:link href="https://linsk27.github.io/index.xml" rel="self" type="application/rss+xml"/><item><title>Skills</title><link>https://linsk27.github.io/skills/</link><pubDate>Fri, 27 Nov 2026 15:28:00 +0800</pubDate><guid>https://linsk27.github.io/skills/</guid><description>&lt;div class="skill-toolbar"&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>404_@林达</title><link>https://linsk27.github.io/</link><description>Recent content on 404_@林达</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>404_@林达</copyright><lastBuildDate>Fri, 27 Nov 2026 17:25:00 +0800</lastBuildDate><atom:link href="https://linsk27.github.io/index.xml" rel="self" type="application/rss+xml"/><item><title>Skills</title><link>https://linsk27.github.io/skills/</link><pubDate>Fri, 27 Nov 2026 15:28:00 +0800</pubDate><guid>https://linsk27.github.io/skills/</guid><description>&lt;div class="skill-toolbar"&gt;
 &lt;div class="skill-filters" role="group" aria-label="筛选 Skills"&gt;
 &lt;button type="button" class="skill-filter is-active" data-filter="all" aria-pressed="true"&gt;全部&lt;/button&gt;
 &lt;button type="button" class="skill-filter" data-filter="windows" aria-pressed="false"&gt;Windows&lt;/button&gt;
@@ -4654,36 +4654,24 @@ alt="Signal Atlas v0.25.7 工作站全景"
 &lt;/tr&gt;
 &lt;/tbody&gt;
 &lt;/table&gt;
-&lt;p&gt;如果其中某个项目对你有帮助，欢迎到对应仓库查看 README、Issue 或点 Star。对我来说，真实使用反馈比在项目页堆更多关键词更有价值。&lt;/p&gt;</description></item><item><title>关于 404_@林达</title><link>https://linsk27.github.io/about/</link><pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate><guid>https://linsk27.github.io/about/</guid><description>&lt;p&gt;我是 404_@林达，主要把前端、全栈和开发工具相关想法做成可以运行、可以验证、可以继续迭代的项目。我的 GitHub 主页是 &lt;a class="link" href="https://github.com/linsk27" target="_blank" rel="noopener"
-&gt;github.com/linsk27&lt;/a&gt;，项目入口是 &lt;a class="link" href="https://linsk27.github.io/projects/" &gt;404_@林达 Projects&lt;/a&gt;，按仓库整理的入口是 &lt;a class="link" href="https://linsk27.github.io/github/" &gt;404_@林达 GitHub 项目索引&lt;/a&gt;。&lt;/p&gt;
-&lt;h2 id="关注方向"&gt;关注方向
-&lt;/h2&gt;&lt;ul&gt;
-&lt;li&gt;开发者工具与资源整理：让资源收集、Pull Request review 和本地开发工作流更清晰。&lt;/li&gt;
-&lt;li&gt;作品集与项目展示：用 Three.js、CSS3D 和项目图谱把作品变成可浏览的系统。&lt;/li&gt;
-&lt;li&gt;本地运维与云资源管理：把云资源、监控检查、告警和排查上下文整理成可操作的工作台。&lt;/li&gt;
-&lt;li&gt;Vue、TypeScript 与 Nuxt：持续整理可运行的前端应用、移动端页面和数据大屏。&lt;/li&gt;
-&lt;li&gt;Flask、MySQL 与全栈实践：把前端页面、后端接口和数据持久化连成完整项目。&lt;/li&gt;
-&lt;li&gt;ECharts 与数据可视化：沉淀 dashboard、智慧社区、能源监测和业务看板类界面。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="推荐项目"&gt;推荐项目
-&lt;/h2&gt;&lt;ul&gt;
-&lt;li&gt;&lt;a class="link" href="https://linsk27.github.io/projects/signal-atlas/" &gt;Signal Atlas&lt;/a&gt;：Three.js 工作站，在有完整 MIT 归因的开源外层上运行原创复古桌面和真实内容入口。&lt;/li&gt;
-&lt;li&gt;&lt;a class="link" href="https://linsk27.github.io/projects/local-ai-ops/" &gt;Local AI Ops&lt;/a&gt;：局域网本地阿里云 AI 运维工作台，用于整理云资源、监控检查、告警和排查建议。&lt;/li&gt;
-&lt;li&gt;&lt;a class="link" href="https://linsk27.github.io/projects/dev-cockpit/" &gt;Dev Cockpit&lt;/a&gt;：本地开发工作台，用于恢复项目技术栈、启动命令、端口、环境和 Git 状态；资源雷达是其中一个模块。&lt;/li&gt;
-&lt;li&gt;&lt;a class="link" href="https://linsk27.github.io/projects/proofpr/" &gt;ProofPR&lt;/a&gt;：不调用大模型的 GitHub Action 和 CLI，用确定性规则检查 Pull Request 证据和风险信号。&lt;/li&gt;
-&lt;li&gt;&lt;a class="link" href="https://linsk27.github.io/projects/feidu/" &gt;feidu&lt;/a&gt;：Nuxt 3、Vue、Tailwind CSS 和 ECharts 智慧社区数据大屏，覆盖安防监控、CIM 平台和能源监测。&lt;/li&gt;
-&lt;li&gt;&lt;a class="link" href="https://linsk27.github.io/projects/ai-vue-flask-blog/" &gt;AI-Vue3-python-flask-Blog&lt;/a&gt;：Vue 3、Flask、MySQL 和 AI 能力组合的博客系统。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="技术关键词"&gt;技术关键词
-&lt;/h2&gt;&lt;p&gt;linsk27 GitHub、linsk27 projects、Signal Atlas、Three.js portfolio、CSS3DRenderer、Local AI Ops、Alibaba Cloud ops console、Vue TypeScript developer、developer workflow tools、GitHub Actions review、Nuxt ECharts dashboard、Vue Flask full stack project。&lt;/p&gt;
-&lt;h2 id="联系方式"&gt;联系方式
-&lt;/h2&gt;&lt;ul&gt;
-&lt;li&gt;GitHub：&lt;a class="link" href="https://github.com/linsk27" target="_blank" rel="noopener"
-&gt;github.com/linsk27&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;项目总览：&lt;a class="link" href="https://linsk27.github.io/projects/" &gt;404_@林达 Projects&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;微信：linsk27&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;如果某个项目对你有参考价值，欢迎进入对应 GitHub 仓库查看 README、运行说明和项目截图。&lt;/p&gt;</description></item><item><title>Dev Cockpit：隔几天回来，也知道项目怎么跑</title><link>https://linsk27.github.io/projects/dev-cockpit/</link><pubDate>Tue, 19 May 2026 00:00:00 +0000</pubDate><guid>https://linsk27.github.io/projects/dev-cockpit/</guid><description>&lt;img src="https://linsk27.github.io/img/projects/dev-cockpit-resource-radar-cards.png" alt="Featured image of post Dev Cockpit：隔几天回来，也知道项目怎么跑" /&gt;&lt;p&gt;最初我只想解决一个很笨、但每天都会遇到的问题：隔几天重新打开项目时，我已经忘了它用什么命令启动、端口在哪、Python 环境是哪一个、上次又为什么失败。Dev Cockpit 就是从这个问题长出来的。&lt;/p&gt;
+&lt;p&gt;如果其中某个项目对你有帮助，欢迎到对应仓库查看 README、Issue 或点 Star。对我来说，真实使用反馈比在项目页堆更多关键词更有价值。&lt;/p&gt;</description></item><item><title>关于 404_@林达</title><link>https://linsk27.github.io/about/</link><pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate><guid>https://linsk27.github.io/about/</guid><description>&lt;p&gt;我是 404_@林达，一名前端与全栈开发者。&lt;/p&gt;
+&lt;p&gt;我喜欢把零散、混乱、需要反复确认的事情，做成能运行、能验证、也能继续迭代的系统。比起只做一个“看起来不错”的页面，我更在意它背后到底解决了什么问题。&lt;/p&gt;
+&lt;p&gt;我的技术路线基本按问题划分，而不是按语言划分。&lt;/p&gt;
+&lt;h2 id="把工程状态变清楚"&gt;把工程状态变清楚
+&lt;/h2&gt;&lt;p&gt;开发环境为什么突然跑不起来、一个 PR 到底缺了什么证据、云资源和告警现在是什么状态，这些问题不该总靠记忆和猜。&lt;/p&gt;
+&lt;p&gt;所以我做了 &lt;a class="link" href="https://linsk27.github.io/projects/dev-cockpit/" &gt;Dev Cockpit&lt;/a&gt;、&lt;a class="link" href="https://linsk27.github.io/projects/proofpr/" &gt;ProofPR&lt;/a&gt; 和 &lt;a class="link" href="https://linsk27.github.io/projects/local-ai-ops/" &gt;Local AI Ops&lt;/a&gt;：把散落的信号收回来，变成可以判断、可以继续行动的工作台。&lt;/p&gt;
+&lt;h2 id="把复杂内容变可读"&gt;把复杂内容变可读
+&lt;/h2&gt;&lt;p&gt;数据大屏、作品集和技术文章都不应该只是信息堆积。真正难的是让人一眼知道先看什么、什么重要、下一步去哪。&lt;/p&gt;
+&lt;p&gt;&lt;a class="link" href="https://linsk27.github.io/projects/signal-atlas/" &gt;Signal Atlas&lt;/a&gt; 用 Three.js 和 CSS3D 把真实网页放进可浏览的工作站；&lt;a class="link" href="https://linsk27.github.io/projects/feidu/" &gt;feidu&lt;/a&gt; 则把安防、能源和社区管理信息整理成更直接的可视化界面。&lt;/p&gt;
+&lt;h2 id="让-ai-进入可靠流程"&gt;让 AI 进入可靠流程
+&lt;/h2&gt;&lt;p&gt;我对 AI 的兴趣不在于让它多聊两句，而在于它能不能进入一条有边界、有证据、有回退路径的工作流。&lt;/p&gt;
+&lt;p&gt;&lt;a class="link" href="https://linsk27.github.io/projects/interview-margin/" &gt;面试边注&lt;/a&gt; 用 AI 辅助理解和复盘，&lt;a class="link" href="https://linsk27.github.io/projects/jingjian/" &gt;竞见&lt;/a&gt; 把公开资料、商品证据和可追溯报告串成任务链。我也会继续整理 Codex Skills，让 Agent 先检查风险，再执行真正有副作用的操作。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;先做能验证的东西，再谈它是否聪明。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;如果你对我的项目、文章或某种技术方案感兴趣，可以从 &lt;a class="link" href="https://linsk27.github.io/projects/" &gt;项目主页&lt;/a&gt; 开始，也可以直接到 &lt;a class="link" href="https://github.com/linsk27" target="_blank" rel="noopener"
+&gt;GitHub&lt;/a&gt; 看源码。&lt;/p&gt;
+&lt;p&gt;合作、交流或问题反馈，可以在项目仓库提交 Issue，或通过微信 &lt;code&gt;linsk27&lt;/code&gt; 联系我。&lt;/p&gt;</description></item><item><title>Dev Cockpit：隔几天回来，也知道项目怎么跑</title><link>https://linsk27.github.io/projects/dev-cockpit/</link><pubDate>Tue, 19 May 2026 00:00:00 +0000</pubDate><guid>https://linsk27.github.io/projects/dev-cockpit/</guid><description>&lt;img src="https://linsk27.github.io/img/projects/dev-cockpit-resource-radar-cards.png" alt="Featured image of post Dev Cockpit：隔几天回来，也知道项目怎么跑" /&gt;&lt;p&gt;最初我只想解决一个很笨、但每天都会遇到的问题：隔几天重新打开项目时，我已经忘了它用什么命令启动、端口在哪、Python 环境是哪一个、上次又为什么失败。Dev Cockpit 就是从这个问题长出来的。&lt;/p&gt;
 &lt;p&gt;它不是 IDE，也不打算替代 VS Code、Docker Desktop 或 Conda。它负责回答的是更靠前的几件事：这个目录是什么项目、应该怎么启动、现在到底有没有运行、端口属于谁、失败信息在哪里。&lt;/p&gt;
 &lt;h2 id="扫描一个项目时程序在看什么"&gt;扫描一个项目时，程序在看什么
 &lt;/h2&gt;&lt;p&gt;把一个目录交给 Dev Cockpit 后，核心扫描器会读取常见标记文件、包管理配置和 Git 状态，识别 Node、Python、Java、PHP、Ruby、.NET、Go、Rust 与 Docker 项目。接着再从 package scripts、常见入口和技术栈约定中推断启动命令与候选端口，并结合进程归属和 HTTP 探测确认实际运行状态。&lt;/p&gt;
