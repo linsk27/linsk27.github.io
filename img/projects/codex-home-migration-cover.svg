@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="90" x2="1490" y2="820" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07111F"/>
+      <stop offset="0.55" stop-color="#0C2239"/>
+      <stop offset="1" stop-color="#102E4D"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="0" cy="0" r="1" gradientTransform="translate(810 430) rotate(90) scale(450 580)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3A86FF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#3A86FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRed" cx="0" cy="0" r="1" gradientTransform="translate(340 460) rotate(90) scale(250 220)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF5A5F" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#FF5A5F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="0" cy="0" r="1" gradientTransform="translate(1260 460) rotate(90) scale(260 220)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2DD4A7" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#2DD4A7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="appIcon" x1="660" y1="250" x2="940" y2="650" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#172238"/>
+      <stop offset="1" stop-color="#080D18"/>
+    </linearGradient>
+    <linearGradient id="driveBlue" x1="1130" y1="340" x2="1400" y2="590" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3A86FF" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#3A86FF" stop-opacity="0.05"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#000814" flood-opacity="0.55"/>
+    </filter>
+    <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" stroke="#8FD3FF" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+  <ellipse cx="800" cy="460" rx="590" ry="420" fill="url(#glowBlue)"/>
+  <ellipse cx="310" cy="460" rx="300" ry="260" fill="url(#glowRed)"/>
+  <ellipse cx="1290" cy="460" rx="300" ry="260" fill="url(#glowGreen)"/>
+
+  <g opacity="0.72">
+    <circle cx="164" cy="136" r="4" fill="#8FD3FF"/>
+    <circle cx="1430" cy="170" r="5" fill="#2DD4A7"/>
+    <circle cx="1400" cy="706" r="4" fill="#8FD3FF"/>
+    <circle cx="194" cy="734" r="3" fill="#FF8C8F"/>
+    <path d="M104 182H232" stroke="#8FD3FF" stroke-opacity="0.24" stroke-linecap="round"/>
+    <path d="M1364 108V216" stroke="#8FD3FF" stroke-opacity="0.24" stroke-linecap="round"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="725" y="495" width="150" height="118" rx="18" fill="#C98D56"/>
+    <path d="M725 532L800 575L875 532V613H725V532Z" fill="#B47642"/>
+    <path d="M725 532L800 575L875 532L800 490L725 532Z" fill="#E3AA70"/>
+    <path d="M800 575V613" stroke="#8B552A" stroke-width="4" stroke-opacity="0.65"/>
+    <path d="M759 512L834 555V592L759 549V512Z" fill="#D79A61"/>
+    <path d="M800 490L765 510L840 552L875 532L800 490Z" fill="#F0C18B" fill-opacity="0.8"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="655" y="220" width="290" height="290" rx="70" fill="#02060E" stroke="#8FD3FF" stroke-opacity="0.28" stroke-width="2"/>
+    <rect x="672" y="237" width="256" height="256" rx="56" fill="url(#appIcon)"/>
+    <path d="M745 326L706 365L745 404" stroke="#F7FBFF" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M855 326L894 365L855 404" stroke="#F7FBFF" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M823 307L777 423" stroke="#3A86FF" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="885" cy="255" r="10" fill="#2DD4A7"/>
+    <circle cx="714" cy="254" r="7" fill="#FF8C8F"/>
+  </g>
+
+  <g opacity="0.84">
+    <circle cx="900" cy="180" r="7" fill="#3A86FF"/>
+    <circle cx="590" cy="550" r="6" fill="#2DD4A7"/>
+    <circle cx="1000" cy="555" r="5" fill="#FF8C8F"/>
+    <path d="M878 205L834 279" stroke="#3A86FF" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="8 10"/>
+    <path d="M612 525L674 466" stroke="#2DD4A7" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="8 10"/>
+    <path d="M974 525L924 456" stroke="#FF8C8F" stroke-opacity="0.4" stroke-width="2" stroke-dasharray="8 10"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="100" y="320" width="310" height="280" rx="34" fill="#0A1727" stroke="#FF8C8F" stroke-opacity="0.32" stroke-width="2"/>
+    <rect x="138" y="360" width="234" height="26" rx="13" fill="#FF5A5F" fill-opacity="0.18"/>
+    <rect x="138" y="360" width="92" height="26" rx="13" fill="#FF5A5F"/>
+    <text x="138" y="458" fill="#F7FBFF" font-family="Consolas, monospace" font-size="64" font-weight="700">C:</text>
+    <text x="138" y="508" fill="#FFB8BA" font-family="Consolas, monospace" font-size="20" letter-spacing="4">ALMOST FULL</text>
+    <path d="M138 552H372" stroke="#FF8C8F" stroke-opacity="0.22" stroke-width="2"/>
+    <circle cx="354" cy="552" r="5" fill="#FF5A5F"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="1190" y="320" width="310" height="280" rx="34" fill="url(#driveBlue)" stroke="#5DCAA5" stroke-opacity="0.38" stroke-width="2"/>
+    <rect x="1228" y="360" width="234" height="26" rx="13" fill="#2DD4A7" fill-opacity="0.14"/>
+    <rect x="1228" y="360" width="172" height="26" rx="13" fill="#2DD4A7"/>
+    <text x="1228" y="458" fill="#F7FBFF" font-family="Consolas, monospace" font-size="64" font-weight="700">D:</text>
+    <text x="1228" y="508" fill="#91F3D8" font-family="Consolas, monospace" font-size="20" letter-spacing="4">MORE ROOM</text>
+    <path d="M1228 552H1462" stroke="#5DCAA5" stroke-opacity="0.22" stroke-width="2"/>
+    <circle cx="1444" cy="552" r="5" fill="#2DD4A7"/>
+  </g>
+
+  <path d="M414 462C510 462 530 365 655 365" stroke="#8FD3FF" stroke-opacity="0.5" stroke-width="4" stroke-linecap="round" stroke-dasharray="12 14"/>
+  <path d="M945 365C1072 365 1090 462 1188 462" stroke="#5DCAA5" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round" stroke-dasharray="12 14"/>
+  <path d="M631 365L605 343L631 321" stroke="#8FD3FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M969 365L995 343L969 321" stroke="#5DCAA5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g opacity="0.9">
+    <text x="800" y="672" text-anchor="middle" fill="#F7FBFF" font-family="Consolas, monospace" font-size="34" font-weight="700" letter-spacing="10">CODEX HOME</text>
+    <text x="800" y="714" text-anchor="middle" fill="#8FD3FF" font-family="Consolas, monospace" font-size="17" letter-spacing="7">CHECK  ·  MOVE  ·  VERIFY</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1599" height="899" rx="24" stroke="#8FD3FF" stroke-opacity="0.18"/>
+</svg>
