@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Pages on 404_@林达</title><link>https://linsk27.github.io/page/</link><description>Recent content in Pages on 404_@林达</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>404_@林达</copyright><lastBuildDate>Fri, 27 Nov 2026 16:00:11 +0800</lastBuildDate><atom:link href="https://linsk27.github.io/page/index.xml" rel="self" type="application/rss+xml"/><item><title>Skills</title><link>https://linsk27.github.io/skills/</link><pubDate>Fri, 27 Nov 2026 15:28:00 +0800</pubDate><guid>https://linsk27.github.io/skills/</guid><description>&lt;div class="skill-toolbar"&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Pages on 404_@林达</title><link>https://linsk27.github.io/page/</link><description>Recent content in Pages on 404_@林达</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><copyright>404_@林达</copyright><lastBuildDate>Fri, 27 Nov 2026 16:13:20 +0800</lastBuildDate><atom:link href="https://linsk27.github.io/page/index.xml" rel="self" type="application/rss+xml"/><item><title>Skills</title><link>https://linsk27.github.io/skills/</link><pubDate>Fri, 27 Nov 2026 15:28:00 +0800</pubDate><guid>https://linsk27.github.io/skills/</guid><description>&lt;div class="skill-toolbar"&gt;
 &lt;div class="skill-filters" role="group" aria-label="筛选 Skills"&gt;
 &lt;button type="button" class="skill-filter is-active" data-filter="all" aria-pressed="true"&gt;全部&lt;/button&gt;
 &lt;button type="button" class="skill-filter" data-filter="windows" aria-pressed="false"&gt;Windows&lt;/button&gt;
@@ -25,7 +25,6 @@
 &lt;a class="skill-button" href="https://linsk27.github.io/downloads/skills/codex-home-migrate.zip" download&gt;下载 Skill&lt;/a&gt;
 &lt;a class="skill-button skill-button-secondary" href="https://linsk27.github.io/p/1127-codex-home-migration/"&gt;阅读使用实录&lt;/a&gt;
 &lt;/div&gt;
-&lt;p class="skill-checksum"&gt;SHA256：&lt;code&gt;ACB37618F86019210BC117D0A97D812418CC46F0D49274C7DEB8E5E68107662C&lt;/code&gt;&lt;/p&gt;
 &lt;/article&gt;
 &lt;/div&gt;
 &lt;p class="skill-filter-empty" id="skill-filter-empty" hidden&gt;没有匹配的 Skill。&lt;/p&gt;
