@@ -2,6 +2,7 @@
 
 > 404_@林达 的个人项目与开发笔记，重点记录竞品研究智能体、本地开发工具、AI 运维、PR 证据检查、Three.js 作品集、数据可视化和全栈实践。
 
+KUI LAB AI Hub: https://www.kuilab.cn/
 Main site: https://linsk27.github.io/
 GitHub profile: https://github.com/linsk27
 Project hub: https://linsk27.github.io/projects/
